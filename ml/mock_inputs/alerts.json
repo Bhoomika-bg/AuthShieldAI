@@ -1,0 +1,18 @@
+[
+  {
+    "alert_id": "alert_001",
+    "tool_id": "tool-001",
+    "severity": "High",
+    "title": "Dormant admin access detected",
+    "description": "A tool with admin privileges has been inactive for more than 30 days.",
+    "created_at": "2026-05-13"
+  },
+  {
+    "alert_id": "alert_002",
+    "tool_id": "tool-002",
+    "severity": "Medium",
+    "title": "Excessive OAuth scopes",
+    "description": "A productivity tool is requesting more scopes than expected.",
+    "created_at": "2026-05-13"
+  }
+]

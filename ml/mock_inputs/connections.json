@@ -1,0 +1,30 @@
+[
+  {
+    "connection_id": "conn-001",
+    "source": "tool-001",
+    "target": "tool-002",
+    "propagation_weight": 0.75,
+    "status": "active"
+  },
+  {
+    "connection_id": "conn-002",
+    "source": "tool-001",
+    "target": "tool-003",
+    "propagation_weight": 0.65,
+    "status": "active"
+  },
+  {
+    "connection_id": "conn-003",
+    "source": "tool-003",
+    "target": "tool-004",
+    "propagation_weight": 0.80,
+    "status": "active"
+  },
+  {
+    "connection_id": "conn-004",
+    "source": "tool-002",
+    "target": "tool-004",
+    "propagation_weight": 0.55,
+    "status": "active"
+  }
+]
