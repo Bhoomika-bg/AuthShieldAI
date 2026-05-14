@@ -1,0 +1,60 @@
+{
+  "active_quarantines": [
+    {
+      "tool_id": "tool-004",
+      "tool_name": "Super Admin Tool",
+      "name": "Super Admin Tool",
+      "oauth_scopes": [
+        "admin",
+        "write",
+        "delete",
+        "full_access"
+      ],
+      "connected_systems": [
+        "AWS",
+        "GitHub",
+        "MongoDB",
+        "Slack"
+      ],
+      "inactive_days": 65,
+      "risk_score": 92,
+      "risk_label": "Critical",
+      "trust_score": 8,
+      "threat_probability": 71,
+      "recommendations": [
+        "Immediately revoke admin OAuth scope from Super Admin Tool",
+        "Rotate all API keys and OAuth tokens for Super Admin Tool",
+        "Revoke all permissions \u2014 tool has been inactive for 65 days",
+        "Rotate AWS access keys immediately",
+        "Reduce GitHub access to read-only",
+        "Enable MFA on this integration immediately"
+      ],
+      "ai_summary": "Super Admin Tool has a risk score of 92 (Critical) with 4 OAuth scopes including admin, write. The primary concern is excessive admin-level OAuth access.",
+      "is_quarantined": true,
+      "containment_reason": "Auto-quarantined: risk_score=92, threat_probability=71, inactive_days=65",
+      "blast_radius": 0,
+      "time_to_compromise": 0,
+      "category": "security",
+      "propagation_blocked": true,
+      "permission_risk": 100,
+      "system_risk": 75,
+      "dormancy_risk": 100,
+      "connectivity_risk": 60,
+      "severity": "CRITICAL",
+      "blast_radius_estimate": 13,
+      "propagation_risk": "Critical",
+      "anomaly_score": 40,
+      "exposure_index": 40,
+      "is_critical_node": true,
+      "containment_time": "2026-05-14T03:55:37.054288",
+      "containment_status": "ACTIVE",
+      "containment_severity": "CRITICAL",
+      "containment_action": "OAuth trust temporarily isolated",
+      "ai_explanation": "This integration was quarantined because it combines high-risk OAuth scopes, excessive connectivity, and prolonged inactivity.",
+      "graph_status": "ISOLATED",
+      "edge_state": "DISCONNECTED",
+      "centrality_score": 33
+    }
+  ],
+  "containment_actions": []
+}

@@ -1,0 +1,90 @@
+{
+  "timeline": [
+    {
+      "step": 1,
+      "time": 0,
+      "event": "Initial Compromise: OAuth Token Stolen",
+      "affected": ["GitHub"],
+      "status": "threat",
+      "description": "Attacker gains access to GitHub OAuth token"
+    },
+    {
+      "step": 2,
+      "time": 2000,
+      "event": "Token Validation Attack",
+      "affected": ["GitHub"],
+      "status": "threat",
+      "description": "Attacker tests token validity and scopes"
+    },
+    {
+      "step": 3,
+      "time": 5000,
+      "event": "Lateral Movement to AWS",
+      "affected": ["AWS"],
+      "status": "threat",
+      "description": "GitHub token used to access AWS resources"
+    },
+    {
+      "step": 4,
+      "time": 8000,
+      "event": "Database Access Attempt",
+      "affected": ["MongoDB"],
+      "status": "threat",
+      "description": "AWS credentials used to access MongoDB"
+    },
+    {
+      "step": 5,
+      "time": 12000,
+      "event": "Auto-Containment Triggered",
+      "affected": ["GitHub"],
+      "status": "containment",
+      "description": "System detected anomaly and revoked GitHub token"
+    },
+    {
+      "step": 6,
+      "time": 14000,
+      "event": "Secondary Token Revoked",
+      "affected": ["AWS"],
+      "status": "containment",
+      "description": "AWS credentials automatically rotated"
+    },
+    {
+      "step": 7,
+      "time": 16000,
+      "event": "Slack Quarantine",
+      "affected": ["Slack"],
+      "status": "containment",
+      "description": "Slack integration isolated pending review"
+    },
+    {
+      "step": 8,
+      "time": 18000,
+      "event": "Admin Notification",
+      "affected": ["All"],
+      "status": "containment",
+      "description": "Security team notified of incident"
+    },
+    {
+      "step": 9,
+      "time": 22000,
+      "event": "Threat Mitigated",
+      "affected": ["All"],
+      "status": "resolved",
+      "description": "All threats contained and systems secured"
+    }
+  ],
+  "statistics": {
+    "totalDuration": 22000,
+    "systemsCompromised": 3,
+    "maxBlastRadius": 67,
+    "containmentTime": 8000,
+    "actionsTaken": 4,
+    "recommendedActions": [
+      "Implement zero-trust architecture for OAuth flows",
+      "Enable real-time token validation",
+      "Increase audit logging for sensitive integrations",
+      "Deploy behavioral anomaly detection",
+      "Rotate all OAuth tokens immediately"
+    ]
+  }
+}

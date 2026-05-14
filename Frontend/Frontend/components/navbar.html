@@ -1,0 +1,160 @@
+<!-- NAVBAR COMPONENT -->
+<nav class="navbar">
+  <div class="navbar-left flex flex-center">
+    <input type="text" id="search-input" class="search-bar" placeholder="Search systems, threats, or tools...">
+  </div>
+
+  <div class="navbar-right flex flex-center">
+    <!-- Threat Indicator -->
+    <div class="threat-indicator">
+      <span class="threat-dot"></span>
+      <span class="threat-label">Live Threat</span>
+    </div>
+
+    <!-- Notifications -->
+    <button class="navbar-btn" title="Notifications" onclick="window.location.href='alerts.html'">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+        <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+      </svg>
+      <span class="notification-badge">3</span>
+    </button>
+
+    <!-- Organization Selector -->
+    <select id="org-selector" class="org-selector" title="Organization">
+      <option value="acme-corp">Acme Corp</option>
+      <option value="techstart">TechStart Inc</option>
+      <option value="enterprise-co">Enterprise Co</option>
+    </select>
+
+    <!-- Admin Avatar -->
+    <div class="admin-profile">
+      <div class="avatar">AD</div>
+      <span class="admin-name">Admin Dev</span>
+    </div>
+  </div>
+</nav>
+
+<style>
+  .navbar-left {
+    flex: 1;
+  }
+
+  .search-bar {
+    width: 100%;
+    max-width: 400px;
+    padding: var(--space-sm) var(--space-md);
+    background-color: var(--color-bg-tertiary);
+    border: 1px solid var(--color-glass-border);
+    border-radius: 8px;
+    color: var(--color-text-primary);
+    font-size: var(--font-size-base);
+  }
+
+  .search-bar::placeholder {
+    color: var(--color-text-muted);
+  }
+
+  .navbar-right {
+    gap: var(--space-lg);
+  }
+
+  .threat-indicator {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm) var(--space-md);
+    background-color: rgba(255, 68, 68, 0.1);
+    border: 1px solid var(--color-critical);
+    border-radius: 8px;
+  }
+
+  .threat-dot {
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-critical);
+    border-radius: 50%;
+    animation: pulse 1.5s infinite;
+  }
+
+  .threat-label {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-critical);
+  }
+
+  .navbar-btn {
+    position: relative;
+    background: none;
+    border: none;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: color var(--transition-fast);
+    padding: var(--space-sm);
+  }
+
+  .navbar-btn:hover {
+    color: var(--color-accent-blue);
+  }
+
+  .notification-badge {
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    width: 16px;
+    height: 16px;
+    background-color: var(--color-critical);
+    color: white;
+    border-radius: 50%;
+    font-size: var(--font-size-xs);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+  }
+
+  .org-selector {
+    padding: var(--space-sm) var(--space-md);
+    background-color: var(--color-bg-tertiary);
+    border: 1px solid var(--color-glass-border);
+    border-radius: 8px;
+    color: var(--color-text-primary);
+    cursor: pointer;
+  }
+
+  .admin-profile {
+    display: flex;
+    align-items: center;
+    gap: var(--space-md);
+    padding-left: var(--space-md);
+    border-left: 1px solid var(--color-glass-border);
+  }
+
+  .avatar {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, var(--color-accent-blue), var(--color-accent-cyan));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: var(--font-size-sm);
+    color: var(--color-bg-primary);
+  }
+
+  .admin-name {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-text-primary);
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.5;
+    }
+  }
+</style>

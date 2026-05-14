@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tool Inventory - AuthShield AI</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/inventory.css">
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <div id="sidebar-container"></div>
+
+  <!-- Navbar -->
+  <div id="navbar-container"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="page-container inventory-page">
+      <!-- Page Header -->
+      <div class="inventory-header">
+        <h1>Tool Inventory</h1>
+        <p class="subtitle">Manage enterprise OAuth applications and integrations</p>
+      </div>
+
+      <!-- Controls -->
+      <div class="inventory-controls card">
+        <div class="control-group">
+          <input type="text" id="inventory-search" class="search-input" placeholder="Search tools...">
+        </div>
+
+        <div class="filter-group">
+          <label for="risk-filter">Risk Level:</label>
+          <select id="risk-filter">
+            <option value="all">All</option>
+            <option value="critical">Critical</option>
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="safe">Safe</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="status-filter">Status:</label>
+          <select id="status-filter">
+            <option value="all">All</option>
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+            <option value="quarantined">Quarantined</option>
+          </select>
+        </div>
+
+        <div class="sort-group">
+          <label for="sort-by">Sort by:</label>
+          <select id="sort-by">
+            <option value="risk-desc">Risk Score (High to Low)</option>
+            <option value="risk-asc">Risk Score (Low to High)</option>
+            <option value="name">Name (A-Z)</option>
+            <option value="last-used">Last Used</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Inventory Table -->
+      <div class="table-container">
+        <table id="inventory-table">
+          <thead>
+            <tr>
+              <th>Tool Name</th>
+              <th>Risk Score</th>
+              <th>Type</th>
+              <th>Connected Systems</th>
+              <th>Last Active</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="inventory-body">
+            <!-- Populated by JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Pagination -->
+      <div class="pagination-controls">
+        <button id="prev-page" class="btn btn-secondary">Previous</button>
+        <span id="page-info" class="page-info">Page 1 of 3</span>
+        <button id="next-page" class="btn btn-secondary">Next</button>
+      </div>
+
+      <!-- Statistics -->
+      <div class="statistics-section mt">
+        <div class="grid grid-4">
+          <div class="card">
+            <div class="stat-title">Total Integrations</div>
+            <div class="stat-value" id="stat-total">128</div>
+          </div>
+          <div class="card">
+            <div class="stat-title">High Risk Tools</div>
+            <div class="stat-value critical" id="stat-critical">12</div>
+          </div>
+          <div class="card">
+            <div class="stat-title">Average Blast Radius</div>
+            <div class="stat-value warning" id="stat-avg-radius">22%</div>
+          </div>
+          <div class="card">
+            <div class="stat-title">Active OAuth Tokens</div>
+            <div class="stat-value" id="stat-tokens">412</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Load Components & Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/inventory.js"></script>
+</body>
+</html>

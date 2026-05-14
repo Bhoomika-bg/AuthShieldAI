@@ -1,0 +1,6 @@
+[
+  { "id": "inv_01", "name": "ChatGPT Plugin", "category": "AI Assistant", "risk_score": 75, "oauth_scopes": ["repo", "read:user"] },
+  { "id": "inv_02", "name": "Notion AI", "category": "Productivity", "risk_score": 30, "oauth_scopes": ["read:workspace"] },
+  { "id": "inv_03", "name": "Canva AI", "category": "Design", "risk_score": 20, "oauth_scopes": ["read:images"] },
+  { "id": "inv_04", "name": "GitHub Copilot", "category": "AI Assistant", "risk_score": 40, "oauth_scopes": ["repo", "write:code"] }
+]

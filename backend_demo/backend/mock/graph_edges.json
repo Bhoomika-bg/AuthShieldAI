@@ -1,0 +1,7 @@
+[
+  { "source": "admin_user_1", "target": "github_repo_1", "type": "owns", "trust_level": "high" },
+  { "source": "admin_user_1", "target": "aws_s3_1", "type": "accesses", "trust_level": "medium" },
+  { "source": "chatgpt_plugin_1", "target": "github_repo_1", "type": "reads", "trust_level": "low" },
+  { "source": "admin_user_1", "target": "chatgpt_plugin_1", "type": "installed", "trust_level": "medium" },
+  { "source": "notion_ai", "target": "slack_workspace", "type": "integrated", "trust_level": "high" }
+]

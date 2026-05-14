@@ -1,0 +1,308 @@
+/* ================================================================
+   DASHBOARD PAGE CSS
+   ================================================================ */
+
+.dashboard-header {
+  margin-bottom: var(--space-xl);
+}
+
+.subtitle {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-md);
+  margin-bottom: 0;
+}
+
+/* ================================================================
+   KPI CARDS SECTION
+   ================================================================ */
+
+.kpi-section {
+  margin-bottom: var(--space-xl);
+}
+
+.kpi-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-lg);
+  min-height: 180px;
+  position: relative;
+  overflow: hidden;
+}
+
+.kpi-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.kpi-label {
+  font-size: var(--font-size-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+  font-weight: 600;
+}
+
+.kpi-value {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+  margin: var(--space-md) 0;
+  position: relative;
+  z-index: 1;
+}
+
+.threat-value {
+  color: var(--color-critical);
+}
+
+.safe-value {
+  color: var(--color-safe);
+}
+
+.warning-value {
+  color: var(--color-medium);
+}
+
+.kpi-sparkline {
+  width: 100%;
+  height: 30px;
+  margin: var(--space-md) 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(0, 212, 255, 0.2) 50%, transparent 100%);
+  border-radius: 4px;
+  position: relative;
+  z-index: 1;
+}
+
+.kpi-footer {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin-top: auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* ================================================================
+   RISK SCORE CIRCLE
+   ================================================================ */
+
+.risk-score-container {
+  width: 120px;
+  height: 120px;
+  position: relative;
+  margin: var(--space-md) auto;
+}
+
+.risk-circle {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border: 3px solid;
+  animation: pulse-glow 2s infinite;
+}
+
+.risk-circle[data-score="73"] {
+  border-color: var(--color-high);
+  background: linear-gradient(135deg, rgba(255, 149, 0, 0.1) 0%, rgba(255, 149, 0, 0.05) 100%);
+}
+
+.risk-percentage {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: var(--color-high);
+}
+
+.risk-label-small {
+  font-size: var(--font-size-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-high);
+  font-weight: 600;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 149, 0, 0.7);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(255, 149, 0, 0);
+  }
+}
+
+/* ================================================================
+   ANALYTICS SECTION
+   ================================================================ */
+
+.analytics-section {
+  margin-bottom: var(--space-xl);
+}
+
+.card-title {
+  margin-bottom: var(--space-lg);
+}
+
+.mini-graph {
+  width: 100%;
+  height: 200px;
+  background-color: var(--color-bg-tertiary);
+  border-radius: 8px;
+  margin-bottom: var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.threat-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.threat-item {
+  padding: var(--space-md);
+  background-color: var(--color-bg-tertiary);
+  border-left: 3px solid;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.threat-item.critical {
+  border-left-color: var(--color-critical);
+  background-color: rgba(255, 68, 68, 0.05);
+}
+
+.threat-item.high {
+  border-left-color: var(--color-high);
+  background-color: rgba(255, 149, 0, 0.05);
+}
+
+.threat-item.medium {
+  border-left-color: var(--color-medium);
+  background-color: rgba(255, 215, 0, 0.05);
+}
+
+.threat-info {
+  flex: 1;
+}
+
+.threat-title {
+  font-weight: 600;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-base);
+  margin-bottom: var(--space-xs);
+}
+
+.threat-time {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.threat-badge {
+  background-color: var(--color-critical);
+  color: white;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: 4px;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+/* ================================================================
+   CONTAINMENT SECTION
+   ================================================================ */
+
+.containment-section {
+  margin-bottom: var(--space-xl);
+}
+
+.activity-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.timeline-event {
+  display: flex;
+  gap: var(--space-md);
+  padding-bottom: var(--space-md);
+  border-bottom: 1px solid var(--color-glass-border);
+}
+
+.timeline-event:last-child {
+  border-bottom: none;
+}
+
+.timeline-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--color-accent-blue);
+  flex-shrink: 0;
+  margin-top: var(--space-xs);
+  box-shadow: var(--glow-sm);
+}
+
+.timeline-content {
+  flex: 1;
+}
+
+.timeline-title {
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.timeline-description {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-xs);
+}
+
+.timeline-time {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+}
+
+.timeline-action {
+  display: inline-block;
+  background-color: rgba(0, 212, 255, 0.1);
+  color: var(--color-accent-blue);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: 4px;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+/* ================================================================
+   ANIMATIONS
+   ================================================================ */
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.kpi-card {
+  animation: slideInUp var(--transition-base);
+}

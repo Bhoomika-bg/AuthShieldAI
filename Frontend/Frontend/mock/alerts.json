@@ -1,0 +1,124 @@
+{
+  "alerts": [
+    {
+      "id": 1,
+      "severity": "critical",
+      "type": "unauthorized-access",
+      "source": "GitHub",
+      "timestamp": "2026-05-14T14:45:00Z",
+      "title": "Unauthorized Credential Rotation",
+      "description": "An OAuth token for GitHub was rotated without authorization. This could indicate a potential compromise of the credential.",
+      "affectedSystems": ["Slack", "AWS"],
+      "actionRequired": true,
+      "status": "open"
+    },
+    {
+      "id": 2,
+      "severity": "critical",
+      "type": "ai-integration-abuse",
+      "source": "ChatGPT",
+      "timestamp": "2026-05-14T14:40:00Z",
+      "title": "Unusual AI Integration Access Pattern",
+      "description": "ChatGPT API is being used to process sensitive customer data. This violates data protection policies.",
+      "affectedSystems": ["Database", "Customer Records"],
+      "actionRequired": true,
+      "status": "open"
+    },
+    {
+      "id": 3,
+      "severity": "high",
+      "type": "lateral-movement",
+      "source": "AWS",
+      "timestamp": "2026-05-14T14:35:00Z",
+      "title": "Suspicious Lateral Movement Detected",
+      "description": "AWS credentials are being used to access MongoDB from an unusual location. This could indicate credential theft.",
+      "affectedSystems": ["MongoDB", "AWS", "Production"],
+      "actionRequired": true,
+      "status": "open"
+    },
+    {
+      "id": 4,
+      "severity": "high",
+      "type": "token-abuse",
+      "source": "Google Workspace",
+      "timestamp": "2026-05-14T14:30:00Z",
+      "title": "OAuth Token Usage Spike",
+      "description": "Google Workspace OAuth token is being used at 10x normal rate. Possible token compromise.",
+      "affectedSystems": ["Gmail", "Drive", "Calendar"],
+      "actionRequired": true,
+      "status": "acknowledged"
+    },
+    {
+      "id": 5,
+      "severity": "high",
+      "type": "data-exfiltration",
+      "source": "Zapier",
+      "timestamp": "2026-05-14T14:25:00Z",
+      "title": "Large Data Transfer Detected",
+      "description": "Zapier is transferring 500MB of data to an external endpoint. Possible data exfiltration attempt.",
+      "affectedSystems": ["Google Workspace", "Slack", "External"],
+      "actionRequired": true,
+      "status": "investigating"
+    },
+    {
+      "id": 6,
+      "severity": "medium",
+      "type": "configuration-drift",
+      "source": "Slack",
+      "timestamp": "2026-05-14T14:20:00Z",
+      "title": "Slack Integration Configuration Changed",
+      "description": "Slack integration permissions were expanded. New scopes: channels:read, users:read:email.",
+      "affectedSystems": ["Slack"],
+      "actionRequired": false,
+      "status": "resolved"
+    },
+    {
+      "id": 7,
+      "severity": "medium",
+      "type": "unusual-activity",
+      "source": "Notion AI",
+      "timestamp": "2026-05-14T14:15:00Z",
+      "title": "AI Model Accessed Sensitive Pages",
+      "description": "Notion AI accessed 47 pages marked as confidential in a 30-minute window.",
+      "affectedSystems": ["Notion", "Internal Docs"],
+      "actionRequired": false,
+      "status": "monitoring"
+    },
+    {
+      "id": 8,
+      "severity": "high",
+      "type": "permission-escalation",
+      "source": "AWS",
+      "timestamp": "2026-05-14T14:10:00Z",
+      "title": "IAM Permissions Escalation Attempt",
+      "description": "AWS IAM credentials attempted to create new administrator role. Request blocked by policy.",
+      "affectedSystems": ["AWS IAM"],
+      "actionRequired": true,
+      "status": "blocked"
+    },
+    {
+      "id": 9,
+      "severity": "medium",
+      "type": "token-expiry-warning",
+      "source": "MongoDB",
+      "timestamp": "2026-05-14T14:05:00Z",
+      "title": "API Token Expiring Soon",
+      "description": "MongoDB API token will expire in 7 days. Consider rotating the credential.",
+      "affectedSystems": ["MongoDB"],
+      "actionRequired": false,
+      "status": "pending"
+    },
+    {
+      "id": 10,
+      "severity": "low",
+      "type": "policy-warning",
+      "source": "GitHub",
+      "timestamp": "2026-05-14T14:00:00Z",
+      "title": "Public Repository Accessed",
+      "description": "GitHub token accessed a public repository without authentication requirement.",
+      "affectedSystems": ["GitHub"],
+      "actionRequired": false,
+      "status": "resolved"
+    }
+  ]
+}

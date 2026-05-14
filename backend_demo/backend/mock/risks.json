@@ -1,0 +1,9 @@
+{
+  "overall_risk_score": 68,
+  "kpi_metrics": {
+    "total_assets": 150,
+    "vulnerable_assets": 12,
+    "quarantined_assets": 3
+  },
+  "threat_summary": "Elevated risk detected due to unverified AI integrations accessing sensitive repos."
+}

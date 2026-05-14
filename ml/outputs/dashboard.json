@@ -1,0 +1,25 @@
+{
+  "risk_score": 92,
+  "risk_label": "Critical",
+  "trust_score": 8,
+  "threat_probability": 71,
+  "recommendations": [
+    "Immediately revoke admin OAuth scope from OAuth Admin Gateway",
+    "Revoke all permissions \u2014 tool has been inactive for 45 days",
+    "Rotate AWS access keys immediately",
+    "Reduce GitHub access to read-only",
+    "Immediately revoke admin OAuth scope from Super Admin Tool",
+    "Rotate all API keys and OAuth tokens for Super Admin Tool",
+    "Revoke all permissions \u2014 tool has been inactive for 65 days",
+    "Enable MFA on this integration immediately"
+  ],
+  "ai_summary": "Super Admin Tool has a risk score of 92 (Critical) with 4 OAuth scopes including admin, write. The primary concern is excessive admin-level OAuth access.",
+  "is_quarantined": true,
+  "containment_reason": "Auto-quarantined: risk_score=92, threat_probability=71, inactive_days=65",
+  "blast_radius": 1,
+  "infection_path": [
+    "tool-004"
+  ],
+  "propagation_blocked": true,
+  "time_to_compromise": 20
+}

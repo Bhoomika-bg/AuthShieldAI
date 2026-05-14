@@ -1,0 +1,10 @@
+{
+  "propagation_path": ["chatgpt_plugin_1", "admin_user_1", "github_repo_1", "aws_s3_1"],
+  "blast_radius": 4,
+  "timeline_events": [
+    { "time": "T-0:00", "event": "Compromise initiated at ChatGPT Plugin" },
+    { "time": "T+0:05", "event": "Lateral movement via Admin User token" },
+    { "time": "T+0:12", "event": "Access to source code repository detected" },
+    { "time": "T+0:15", "event": "Containment triggered: AWS S3 bucket access revoked" }
+  ]
+}

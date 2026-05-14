@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Network Trust Graph - AuthShield AI</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/graph.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <div id="sidebar-container"></div>
+
+  <!-- Navbar -->
+  <div id="navbar-container"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="page-container graph-page">
+      <!-- Page Header -->
+      <div class="graph-header">
+        <h1>OAuth Trust Network</h1>
+        <p class="subtitle">Visualize and manage OAuth integrations and trust relationships</p>
+      </div>
+
+      <!-- Controls Bar -->
+      <div class="graph-controls">
+        <div class="controls-left">
+          <input type="text" id="graph-search" class="search-input" placeholder="Search nodes...">
+          <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="critical">Critical</button>
+            <button class="filter-btn" data-filter="high">High Risk</button>
+            <button class="filter-btn" data-filter="medium">Medium</button>
+            <button class="filter-btn" data-filter="safe">Safe</button>
+          </div>
+        </div>
+        <div class="controls-right">
+          <button class="btn btn-secondary" id="reset-zoom">Reset View</button>
+          <button class="btn btn-secondary" id="pause-simulation">Pause Forces</button>
+        </div>
+      </div>
+
+      <!-- Graph Container -->
+      <div class="graph-container">
+        <svg id="graph-svg" class="graph-canvas"></svg>
+        <div class="zoom-controls">
+          <button id="zoom-in" class="zoom-btn" title="Zoom In">+</button>
+          <button id="zoom-out" class="zoom-btn" title="Zoom Out">−</button>
+        </div>
+      </div>
+
+      <!-- Intelligence Panel (Right Sidebar) -->
+      <div class="intelligence-panel" id="intelligence-panel">
+        <div class="panel-header">
+          <h3>Node Intelligence</h3>
+          <button id="close-panel" class="close-btn">×</button>
+        </div>
+        <div class="panel-content" id="panel-content">
+          <p class="text-muted text-center pt pb">Select a node to view details</p>
+        </div>
+      </div>
+
+      <!-- Bottom Analytics Bar -->
+      <div class="graph-analytics">
+        <div class="analytics-item">
+          <span class="analytics-label">Total Nodes</span>
+          <span class="analytics-value" id="node-count">0</span>
+        </div>
+        <div class="analytics-item">
+          <span class="analytics-label">Trust Relationships</span>
+          <span class="analytics-value" id="edge-count">0</span>
+        </div>
+        <div class="analytics-item">
+          <span class="analytics-label">Critical Integrations</span>
+          <span class="analytics-value critical" id="critical-count">0</span>
+        </div>
+        <div class="analytics-item">
+          <span class="analytics-label">Quarantined Systems</span>
+          <span class="analytics-value quarantined" id="quarantine-count">0</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Load Components & Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/graph.js"></script>
+</body>
+</html>

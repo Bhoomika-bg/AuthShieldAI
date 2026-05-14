@@ -1,0 +1,94 @@
+{
+  "edges": [
+    {
+      "id": "edge-1",
+      "source": "github",
+      "target": "slack",
+      "type": "oauth-token-flow",
+      "trustScore": 0.72,
+      "lastFlow": "2026-05-14T14:30:00Z",
+      "riskLevel": "high"
+    },
+    {
+      "id": "edge-2",
+      "source": "aws",
+      "target": "mongodb",
+      "type": "direct-connection",
+      "trustScore": 0.45,
+      "lastFlow": "2026-05-14T14:25:00Z",
+      "riskLevel": "critical"
+    },
+    {
+      "id": "edge-3",
+      "source": "github",
+      "target": "aws",
+      "type": "cicd-deployment",
+      "trustScore": 0.68,
+      "lastFlow": "2026-05-14T14:20:00Z",
+      "riskLevel": "high"
+    },
+    {
+      "id": "edge-4",
+      "source": "google",
+      "target": "slack",
+      "type": "oauth-token-flow",
+      "trustScore": 0.81,
+      "lastFlow": "2026-05-14T14:00:00Z",
+      "riskLevel": "medium"
+    },
+    {
+      "id": "edge-5",
+      "source": "chatgpt",
+      "target": "slack",
+      "type": "ai-integration-risky",
+      "trustScore": 0.38,
+      "lastFlow": "2026-05-14T14:10:00Z",
+      "riskLevel": "critical"
+    },
+    {
+      "id": "edge-6",
+      "source": "zapier",
+      "target": "google",
+      "type": "automation-link",
+      "trustScore": 0.59,
+      "lastFlow": "2026-05-14T13:20:00Z",
+      "riskLevel": "medium"
+    },
+    {
+      "id": "edge-7",
+      "source": "canva",
+      "target": "google",
+      "type": "ai-data-access",
+      "trustScore": 0.52,
+      "lastFlow": "2026-05-14T13:50:00Z",
+      "riskLevel": "high"
+    },
+    {
+      "id": "edge-8",
+      "source": "notion",
+      "target": "slack",
+      "type": "automation-link",
+      "trustScore": 0.75,
+      "lastFlow": "2026-05-14T14:20:00Z",
+      "riskLevel": "medium"
+    },
+    {
+      "id": "edge-9",
+      "source": "aws",
+      "target": "slack",
+      "type": "alerting-integration",
+      "trustScore": 0.64,
+      "lastFlow": "2026-05-14T14:15:00Z",
+      "riskLevel": "high"
+    },
+    {
+      "id": "edge-10",
+      "source": "github",
+      "target": "mongodb",
+      "type": "database-access",
+      "trustScore": 0.41,
+      "lastFlow": "2026-05-14T14:05:00Z",
+      "riskLevel": "critical"
+    }
+  ]
+}

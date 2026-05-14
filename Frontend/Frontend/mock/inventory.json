@@ -1,0 +1,172 @@
+{
+  "tools": [
+    {
+      "id": "github-1",
+      "name": "GitHub",
+      "type": "VCS",
+      "riskScore": 8.5,
+      "riskLevel": "high",
+      "connectedSystems": 12,
+      "lastActive": "2026-05-14T14:30:00Z",
+      "status": "active",
+      "tokens": 23,
+      "blastRadius": 45
+    },
+    {
+      "id": "aws-1",
+      "name": "AWS",
+      "type": "Cloud",
+      "riskScore": 9.2,
+      "riskLevel": "critical",
+      "connectedSystems": 8,
+      "lastActive": "2026-05-14T14:25:00Z",
+      "status": "active",
+      "tokens": 15,
+      "blastRadius": 92
+    },
+    {
+      "id": "slack-1",
+      "name": "Slack",
+      "type": "Communication",
+      "riskScore": 5.8,
+      "riskLevel": "medium",
+      "connectedSystems": 5,
+      "lastActive": "2026-05-14T13:45:00Z",
+      "status": "active",
+      "tokens": 3,
+      "blastRadius": 28
+    },
+    {
+      "id": "chatgpt-1",
+      "name": "ChatGPT",
+      "type": "AI",
+      "riskScore": 8.2,
+      "riskLevel": "high",
+      "connectedSystems": 6,
+      "lastActive": "2026-05-14T14:10:00Z",
+      "status": "active",
+      "tokens": 8,
+      "blastRadius": 67
+    },
+    {
+      "id": "google-1",
+      "name": "Google Workspace",
+      "type": "Productivity",
+      "riskScore": 7.8,
+      "riskLevel": "high",
+      "connectedSystems": 10,
+      "lastActive": "2026-05-14T14:00:00Z",
+      "status": "active",
+      "tokens": 18,
+      "blastRadius": 56
+    },
+    {
+      "id": "mongodb-1",
+      "name": "MongoDB",
+      "type": "Database",
+      "riskScore": 9.1,
+      "riskLevel": "critical",
+      "connectedSystems": 7,
+      "lastActive": "2026-05-14T14:35:00Z",
+      "status": "active",
+      "tokens": 12,
+      "blastRadius": 88
+    },
+    {
+      "id": "zapier-1",
+      "name": "Zapier",
+      "type": "Automation",
+      "riskScore": 6.5,
+      "riskLevel": "medium",
+      "connectedSystems": 4,
+      "lastActive": "2026-05-14T13:20:00Z",
+      "status": "active",
+      "tokens": 2,
+      "blastRadius": 34
+    },
+    {
+      "id": "canva-1",
+      "name": "Canva AI",
+      "type": "AI",
+      "riskScore": 7.9,
+      "riskLevel": "high",
+      "connectedSystems": 3,
+      "lastActive": "2026-05-14T13:50:00Z",
+      "status": "active",
+      "tokens": 5,
+      "blastRadius": 41
+    },
+    {
+      "id": "notion-1",
+      "name": "Notion AI",
+      "type": "Productivity",
+      "riskScore": 6.2,
+      "riskLevel": "medium",
+      "connectedSystems": 2,
+      "lastActive": "2026-05-14T14:20:00Z",
+      "status": "active",
+      "tokens": 1,
+      "blastRadius": 22
+    },
+    {
+      "id": "datadog-1",
+      "name": "Datadog",
+      "type": "Monitoring",
+      "riskScore": 5.5,
+      "riskLevel": "medium",
+      "connectedSystems": 4,
+      "lastActive": "2026-05-10T10:00:00Z",
+      "status": "inactive",
+      "tokens": 2,
+      "blastRadius": 15
+    },
+    {
+      "id": "stripe-1",
+      "name": "Stripe",
+      "type": "Payment",
+      "riskScore": 8.7,
+      "riskLevel": "high",
+      "connectedSystems": 3,
+      "lastActive": "2026-05-14T12:00:00Z",
+      "status": "active",
+      "tokens": 4,
+      "blastRadius": 71
+    },
+    {
+      "id": "sendgrid-1",
+      "name": "SendGrid",
+      "type": "Email",
+      "riskScore": 6.1,
+      "riskLevel": "medium",
+      "connectedSystems": 5,
+      "lastActive": "2026-05-14T11:30:00Z",
+      "status": "active",
+      "tokens": 3,
+      "blastRadius": 32
+    },
+    {
+      "id": "github-enterprise-1",
+      "name": "GitHub Enterprise",
+      "type": "VCS",
+      "riskScore": 8.9,
+      "riskLevel": "high",
+      "connectedSystems": 9,
+      "lastActive": "2026-05-14T14:15:00Z",
+      "status": "active",
+      "tokens": 7,
+      "blastRadius": 58
+    },
+    {
+      "id": "twilio-1",
+      "name": "Twilio",
+      "type": "Communication",
+      "riskScore": 7.3,
+      "riskLevel": "high",
+      "connectedSystems": 2,
+      "lastActive": "2026-05-13T09:00:00Z",
+      "status": "quarantined",
+      "tokens": 1,
+      "blastRadius": 19
+    }
+  ]
+}

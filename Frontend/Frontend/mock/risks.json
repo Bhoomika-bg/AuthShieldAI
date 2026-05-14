@@ -1,0 +1,39 @@
+{
+  "riskScore": 73,
+  "riskLevel": "high",
+  "trend": "+12.4%",
+  "activeThreats": 12,
+  "criticalThreats": 2,
+  "highThreats": 5,
+  "mediumThreats": 5,
+  "protectedSystems": 48,
+  "totalEndpoints": 1462,
+  "validatedEndpoints": 1462,
+  "quarantinedAssets": 3,
+  "totalIntegrations": 128,
+  "riskIntegrations": 24,
+  "metrics": {
+    "avgBlastRadius": 22,
+    "maxBlastRadius": 92,
+    "activeTokens": 412,
+    "expiredTokens": 18,
+    "recentBreach": "2 hours ago"
+  },
+  "riskTrend": [
+    {"date": "2026-05-08", "score": 61},
+    {"date": "2026-05-09", "score": 64},
+    {"date": "2026-05-10", "score": 67},
+    {"date": "2026-05-11", "score": 69},
+    {"date": "2026-05-12", "score": 71},
+    {"date": "2026-05-13", "score": 72},
+    {"date": "2026-05-14", "score": 73}
+  ],
+  "threatsByType": {
+    "unauthorized-access": 3,
+    "ai-integration-abuse": 2,
+    "lateral-movement": 2,
+    "token-abuse": 2,
+    "data-exfiltration": 1,
+    "permission-escalation": 2
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "integrations": [
+    {
+      "id": "github-oauth",
+      "name": "GitHub",
+      "icon": "🐙",
+      "status": "connected",
+      "lastSynced": "2026-05-14T14:30:00Z",
+      "permissions": ["repo", "user", "gist"],
+      "description": "Source code management and CI/CD"
+    },
+    {
+      "id": "aws-oauth",
+      "name": "AWS",
+      "icon": "☁️",
+      "status": "connected",
+      "lastSynced": "2026-05-14T14:25:00Z",
+      "permissions": ["ec2", "s3", "iam", "rds"],
+      "description": "Cloud infrastructure and services"
+    },
+    {
+      "id": "slack-oauth",
+      "name": "Slack",
+      "icon": "💬",
+      "status": "connected",
+      "lastSynced": "2026-05-14T13:45:00Z",
+      "permissions": ["chat:write", "users:read"],
+      "description": "Team communication and alerts"
+    },
+    {
+      "id": "google-oauth",
+      "name": "Google Workspace",
+      "icon": "📧",
+      "status": "connected",
+      "lastSynced": "2026-05-14T14:00:00Z",
+      "permissions": ["gmail", "drive", "calendar"],
+      "description": "Email, documents, and calendar"
+    },
+    {
+      "id": "mongodb-oauth",
+      "name": "MongoDB",
+      "icon": "🗄️",
+      "status": "connected",
+      "lastSynced": "2026-05-14T14:35:00Z",
+      "permissions": ["read", "write", "admin"],
+      "description": "NoSQL database service"
+    },
+    {
+      "id": "datadog-oauth",
+      "name": "Datadog",
+      "icon": "📊",
+      "status": "disconnected",
+      "lastSynced": "2026-05-10T10:00:00Z",
+      "permissions": [],
+      "description": "Monitoring and analytics"
+    }
+  ],
+  "tokens": [
+    {
+      "id": "token-1",
+      "name": "Production API Token",
+      "prefix": "sk_live_...",
+      "permissions": ["read", "write"],
+      "created": "2026-04-01T00:00:00Z",
+      "lastUsed": "2026-05-14T14:35:00Z",
+      "status": "active"
+    },
+    {
+      "id": "token-2",
+      "name": "Internal Audit Tool",
+      "prefix": "sk_test_...",
+      "permissions": ["read"],
+      "created": "2026-05-01T00:00:00Z",
+      "lastUsed": "2026-05-14T10:00:00Z",
+      "status": "active"
+    },
+    {
+      "id": "token-3",
+      "name": "Legacy Integration",
+      "prefix": "sk_legacy_...",
+      "permissions": ["read", "write", "admin"],
+      "created": "2025-01-01T00:00:00Z",
+      "lastUsed": "2026-05-13T00:00:00Z",
+      "status": "active"
+    }
+  ],
+  "policies": [
+    {
+      "id": "policy-1",
+      "name": "Auto-Revoke High Risk Tokens",
+      "description": "Automatically revoke OAuth tokens flagged as high risk by anomaly detection",
+      "enabled": true,
+      "settings": {
+        "threshold": 0.8,
+        "delay": 300,
+        "notification": true
+      }
+    },
+    {
+      "id": "policy-2",
+      "name": "Quarantine Risky Integrations",
+      "description": "Automatically quarantine integrations with suspicious activity",
+      "enabled": true,
+      "settings": {
+        "activityThreshold": 5,
+        "timeWindow": 3600,
+        "autoRecover": false
+      }
+    },
+    {
+      "id": "policy-3",
+      "name": "Enforce Token Rotation",
+      "description": "Require rotation of OAuth tokens every 30 days",
+      "enabled": false,
+      "settings": {
+        "rotationDays": 30,
+        "warningDays": 7,
+        "enforced": true
+      }
+    },
+    {
+      "id": "policy-4",
+      "name": "Real-time Threat Detection",
+      "description": "Enable continuous monitoring for anomalous OAuth usage patterns",
+      "enabled": true,
+      "settings": {
+        "sensitivity": "high",
+        "updateInterval": 60,
+        "reporting": true
+      }
+    }
+  ],
+  "zeroTrust": [
+    {
+      "id": "zt-1",
+      "name": "Continuous Auth Verify",
+      "description": "Continuously verify OAuth tokens at every API call",
+      "enabled": true
+    },
+    {
+      "id": "zt-2",
+      "name": "Behavioral Anomaly Detection",
+      "description": "Detect unusual access patterns and geographical inconsistencies",
+      "enabled": true
+    },
+    {
+      "id": "zt-3",
+      "name": "Device Posture Checks",
+      "description": "Verify device security status before granting access",
+      "enabled": false
+    },
+    {
+      "id": "zt-4",
+      "name": "Context-Aware Access Control",
+      "description": "Adjust permissions based on user context and risk factors",
+      "enabled": true
+    },
+    {
+      "id": "zt-5",
+      "name": "Micro-Segmentation",
+      "description": "Isolate integration segments with strict network policies",
+      "enabled": false
+    }
+  ]
+}

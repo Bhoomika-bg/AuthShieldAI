@@ -1,0 +1,112 @@
+{
+  "nodes": [
+    {
+      "id": "github",
+      "name": "GitHub",
+      "type": "oauth-provider",
+      "riskLevel": "high",
+      "lastUsed": "2026-05-14T14:30:00Z",
+      "scopes": ["repo", "user", "gist"],
+      "blastRadius": 45,
+      "connectedSystems": 12,
+      "tokenCount": 23,
+      "description": "Source code repository and CI/CD integration"
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "type": "oauth-provider",
+      "riskLevel": "critical",
+      "lastUsed": "2026-05-14T14:25:00Z",
+      "scopes": ["ec2", "s3", "iam", "rds"],
+      "blastRadius": 92,
+      "connectedSystems": 8,
+      "tokenCount": 15,
+      "description": "Cloud infrastructure and services"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "type": "oauth-consumer",
+      "riskLevel": "medium",
+      "lastUsed": "2026-05-14T13:45:00Z",
+      "scopes": ["chat:write", "users:read"],
+      "blastRadius": 28,
+      "connectedSystems": 5,
+      "tokenCount": 3,
+      "description": "Team communication platform"
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "type": "ai-integration",
+      "riskLevel": "high",
+      "lastUsed": "2026-05-14T14:10:00Z",
+      "scopes": ["api-read", "embeddings"],
+      "blastRadius": 67,
+      "connectedSystems": 6,
+      "tokenCount": 8,
+      "description": "AI language model integration"
+    },
+    {
+      "id": "google",
+      "name": "Google Workspace",
+      "type": "oauth-provider",
+      "riskLevel": "high",
+      "lastUsed": "2026-05-14T14:00:00Z",
+      "scopes": ["gmail", "drive", "calendar"],
+      "blastRadius": 56,
+      "connectedSystems": 10,
+      "tokenCount": 18,
+      "description": "Email, documents, and calendar"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "type": "database",
+      "riskLevel": "critical",
+      "lastUsed": "2026-05-14T14:35:00Z",
+      "scopes": ["read", "write", "admin"],
+      "blastRadius": 88,
+      "connectedSystems": 7,
+      "tokenCount": 12,
+      "description": "NoSQL database service"
+    },
+    {
+      "id": "zapier",
+      "name": "Zapier",
+      "type": "automation",
+      "riskLevel": "medium",
+      "lastUsed": "2026-05-14T13:20:00Z",
+      "scopes": ["integrations:write"],
+      "blastRadius": 34,
+      "connectedSystems": 4,
+      "tokenCount": 2,
+      "description": "Workflow automation platform"
+    },
+    {
+      "id": "canva",
+      "name": "Canva AI",
+      "type": "ai-integration",
+      "riskLevel": "high",
+      "lastUsed": "2026-05-14T13:50:00Z",
+      "scopes": ["design:create", "image:generate"],
+      "blastRadius": 41,
+      "connectedSystems": 3,
+      "tokenCount": 5,
+      "description": "AI-powered design platform"
+    },
+    {
+      "id": "notion",
+      "name": "Notion AI",
+      "type": "ai-integration",
+      "riskLevel": "medium",
+      "lastUsed": "2026-05-14T14:20:00Z",
+      "scopes": ["database:read", "page:write"],
+      "blastRadius": 22,
+      "connectedSystems": 2,
+      "tokenCount": 1,
+      "description": "AI-enhanced workspace and notes"
+    }
+  ]
+}

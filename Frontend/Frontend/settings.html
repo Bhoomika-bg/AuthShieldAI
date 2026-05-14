@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings - AuthShield AI</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/settings.css">
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <div id="sidebar-container"></div>
+
+  <!-- Navbar -->
+  <div id="navbar-container"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="page-container settings-page">
+      <!-- Page Header -->
+      <div class="settings-header">
+        <h1>Settings & Configuration</h1>
+        <p class="subtitle">OAuth integrations, API tokens, and security policies</p>
+      </div>
+
+      <!-- Settings Tabs -->
+      <div class="settings-tabs">
+        <button class="tab-btn active" data-tab="integrations">Integrations</button>
+        <button class="tab-btn" data-tab="tokens">API Tokens</button>
+        <button class="tab-btn" data-tab="policies">Security Policies</button>
+        <button class="tab-btn" data-tab="zero-trust">Zero Trust</button>
+      </div>
+
+      <!-- Integrations Tab -->
+      <div id="integrations-tab" class="tab-content active">
+        <h3>Connected Integrations</h3>
+        <div class="integrations-grid" id="integrations-grid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- API Tokens Tab -->
+      <div id="tokens-tab" class="tab-content hidden">
+        <h3>API Token Management</h3>
+        <div class="mb">
+          <button class="btn btn-primary" id="create-token-btn">Create New Token</button>
+        </div>
+        <div class="table-container">
+          <table id="tokens-table">
+            <thead>
+              <tr>
+                <th>Token Name</th>
+                <th>Prefix</th>
+                <th>Permissions</th>
+                <th>Created</th>
+                <th>Last Used</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="tokens-body">
+              <!-- Populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Security Policies Tab -->
+      <div id="policies-tab" class="tab-content hidden">
+        <h3>Containment & Auto-Response Policies</h3>
+        <div class="policies-list" id="policies-list">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Zero Trust Tab -->
+      <div id="zero-trust-tab" class="tab-content hidden">
+        <h3>Zero Trust Architecture</h3>
+        <div class="zero-trust-settings" id="zero-trust-settings">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Create Token Modal -->
+  <div id="token-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>Create API Token</h2>
+        <button class="close-btn" onclick="document.getElementById('token-modal').classList.add('hidden')">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label for="token-name">Token Name</label>
+          <input type="text" id="token-name" placeholder="e.g., Production API Token">
+        </div>
+        <div class="form-group">
+          <label for="token-permissions">Permissions</label>
+          <div class="permissions-list">
+            <label><input type="checkbox" checked> Read</label>
+            <label><input type="checkbox"> Write</label>
+            <label><input type="checkbox"> Admin</label>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" onclick="document.getElementById('token-modal').classList.add('hidden')">Cancel</button>
+        <button class="btn btn-primary" id="save-token">Create Token</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load Components & Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/settings.js"></script>
+</body>
+</html>

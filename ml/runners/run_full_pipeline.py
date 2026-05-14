@@ -19,6 +19,7 @@ from ml.intelligence import (
 )
 from ml.utils.formatter import format_json
 from ml.utils.graph_helpers import load_json_file, normalize_tool_schema
+import os
 
 
 def load_mock_inputs():
@@ -83,7 +84,7 @@ def run_pipeline():
     containment_engine = ContainmentEngine()
 
     scored_tools = scorer.score_all(normalized_tools)
-    detector.detect(scored_tools)
+    alerts = detector.detect(scored_tools)
 
     for tool in scored_tools:
         trust_analyzer.analyze(tool)
@@ -110,17 +111,34 @@ def run_pipeline():
         propagation_metrics = propagation_engine.calculate(graph, simulation["propagation_path"], simulation["blast_radius"])
         simulation.update(propagation_metrics)
 
+    # Map node and edge data for frontend
+    nodes_data = [{"id": node, **data} for node, data in graph.nodes(data=True)]
+    edges_data = [{"source": u, "target": v, **data} for u, v, data in graph.edges(data=True)]
+
     final_response = {
-        "pipeline_status": "ok" if "error" not in simulation else "error",
-        "summary": build_summary(primary_tool, evaluated_tools, simulation),
-        "tools": evaluated_tools,
+        "dashboard": build_summary(primary_tool, evaluated_tools, simulation),
         "graph": {
-            "nodes": list(graph.nodes),
-            "adjacency": adjacency,
+            "nodes": nodes_data,
+            "edges": edges_data,
             "trigger_tool_id": trigger_tool_id,
         },
         "simulation": simulation,
+        "alerts": alerts,
+        "inventory": evaluated_tools,
+        "containment": {
+            "active_quarantines": [t for t in evaluated_tools if t.get("is_quarantined")],
+            "containment_actions": simulation.get("containment_actions", [])
+        }
     }
+
+    # Ensure output directory exists
+    outputs_dir = ROOT / "outputs"
+    os.makedirs(outputs_dir, exist_ok=True)
+    
+    # Export individual JSON files
+    for key, data in final_response.items():
+        with open(outputs_dir / f"{key}.json", "w") as f:
+            json.dump(data, f, indent=2)
 
     return final_response
 
@@ -128,7 +146,7 @@ def run_pipeline():
 def main():
     try:
         result = run_pipeline()
-        print(format_json(result))
+        print(format_json({"status": "Success", "message": "Pipeline executed and exported to outputs/"}))
     except Exception as exc:
         print(format_json({"error": str(exc)}))
 

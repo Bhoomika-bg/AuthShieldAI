@@ -1,0 +1,8 @@
+[
+  { "id": "admin_user_1", "type": "User", "label": "Alice Admin", "risk_score": 85, "quarantine_status": false },
+  { "id": "github_repo_1", "type": "Repository", "label": "auth-shield-core", "risk_score": 90, "quarantine_status": false },
+  { "id": "slack_workspace", "type": "Workspace", "label": "Eng Team Slack", "risk_score": 40, "quarantine_status": false },
+  { "id": "aws_s3_1", "type": "Storage", "label": "customer-data-bucket", "risk_score": 95, "quarantine_status": true },
+  { "id": "chatgpt_plugin_1", "type": "AITool", "label": "ChatGPT Dev Assist", "risk_score": 75, "quarantine_status": false },
+  { "id": "notion_ai", "type": "AITool", "label": "Notion AI", "risk_score": 30, "quarantine_status": false }
+]

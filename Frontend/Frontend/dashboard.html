@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuthShield AI - Enterprise Cybersecurity Platform</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <div id="sidebar-container"></div>
+
+  <!-- Navbar -->
+  <div id="navbar-container"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="page-container">
+      <!-- Dashboard Header -->
+      <div class="dashboard-header">
+        <h1>Dashboard</h1>
+        <p class="subtitle">Real-time OAuth Trust Intelligence & Breach Containment</p>
+      </div>
+
+      <!-- KPI Cards Grid -->
+      <section class="kpi-section">
+        <div class="grid grid-4">
+          <!-- Risk Score Card -->
+          <div class="kpi-card">
+            <div class="kpi-label">Risk Score</div>
+            <div class="risk-score-container">
+              <div class="risk-circle" data-score="73">
+                <div class="risk-percentage">73</div>
+                <div class="risk-label-small">HIGH</div>
+              </div>
+            </div>
+            <div class="kpi-footer">↑ 12.4% this week</div>
+          </div>
+
+          <!-- Active Threats -->
+          <div class="kpi-card">
+            <div class="kpi-label">Active Threats</div>
+            <div class="kpi-value threat-value">12</div>
+            <div class="kpi-sparkline" id="threats-spark"></div>
+            <div class="kpi-footer">2 critical, 5 high</div>
+          </div>
+
+          <!-- Protected Systems -->
+          <div class="kpi-card">
+            <div class="kpi-label">Protected Systems</div>
+            <div class="kpi-value safe-value">48</div>
+            <div class="kpi-sparkline" id="systems-spark"></div>
+            <div class="kpi-footer">All endpoints secure</div>
+          </div>
+
+          <!-- Quarantined Assets -->
+          <div class="kpi-card">
+            <div class="kpi-label">Quarantined Assets</div>
+            <div class="kpi-value warning-value">3</div>
+            <div class="kpi-sparkline" id="quarantine-spark"></div>
+            <div class="kpi-footer">Under investigation</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Analytics & Feed Section -->
+      <section class="analytics-section">
+        <div class="grid grid-2">
+          <!-- Mini Trust Graph -->
+          <div class="card">
+            <h3 class="card-title">OAuth Trust Network</h3>
+            <div id="mini-graph" class="mini-graph" style="height: 250px; position: relative;">
+              <!-- Will be populated by JS -->
+            </div>
+            <button class="btn btn-primary mt" onclick="window.location.href='graph.html'">View Full Graph</button>
+          </div>
+
+          <!-- Recent Threats -->
+          <div class="card">
+            <h3 class="card-title">Recent Threats</h3>
+            <div class="threat-list" id="threat-list">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Containment Activity -->
+      <section class="containment-section">
+        <div class="card">
+          <h3 class="card-title">Containment Activity</h3>
+          <div class="activity-timeline" id="activity-timeline">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Load Components -->
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

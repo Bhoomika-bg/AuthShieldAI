@@ -33,6 +33,9 @@ class RiskScorer:
             tool["connectivity_risk"] = connectivity_score
             tool["risk_score"] = final_score
             tool["risk_label"] = risk_label
+            tool["severity"] = risk_label.upper()
+            tool["blast_radius_estimate"] = min(100, int((final_score / 100) * 15)) # Placeholder mock estimate
+            tool["propagation_risk"] = risk_label
             return tool
         except Exception as e:
             raise

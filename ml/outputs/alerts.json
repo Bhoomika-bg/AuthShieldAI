@@ -1,0 +1,30 @@
+[
+  {
+    "alert_id": "alert_001",
+    "tool_id": "tool-001",
+    "tool_name": "OAuth Admin Gateway",
+    "severity": "Medium",
+    "alert_type": "DormantAdmin",
+    "title": "DormantAdmin detected for OAuth Admin Gateway",
+    "description": "A dormant tool retains admin privileges after 30 days of inactivity.",
+    "risk_score": 69,
+    "threat_probability": 54,
+    "recommended_action": "Remove admin access and review inactive tool permissions.",
+    "created_at": "2026-05-14",
+    "is_resolved": false
+  },
+  {
+    "alert_id": "alert_004",
+    "tool_id": "tool-004",
+    "tool_name": "Super Admin Tool",
+    "severity": "Medium",
+    "alert_type": "DormantAdmin",
+    "title": "DormantAdmin detected for Super Admin Tool",
+    "description": "A dormant tool retains admin privileges after 30 days of inactivity.",
+    "risk_score": 92,
+    "threat_probability": 66,
+    "recommended_action": "Remove admin access and review inactive tool permissions.",
+    "created_at": "2026-05-14",
+    "is_resolved": false
+  }
+]

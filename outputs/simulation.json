@@ -1,0 +1,47 @@
+{
+  "trigger_tool_id": "tool-004",
+  "trigger_tool_name": "Super Admin Tool",
+  "propagation_path": [
+    {
+      "tool_id": "tool-004",
+      "tool_name": "Super Admin Tool",
+      "layer": 0,
+      "time_to_compromise": 0,
+      "risk_score": 92,
+      "threat_probability": 71,
+      "is_quarantined": true
+    }
+  ],
+  "propagation_steps": [
+    {
+      "tool_id": "tool-004",
+      "tool_name": "Super Admin Tool",
+      "layer": 0,
+      "time_to_compromise": 0,
+      "risk_score": 92,
+      "threat_probability": 71,
+      "is_quarantined": true
+    }
+  ],
+  "infected_nodes": [
+    "tool-004"
+  ],
+  "blocked_nodes": [],
+  "attack_paths": [],
+  "containment_actions": [],
+  "blast_radius": 1,
+  "blast_radius_percentage": 25,
+  "affected_systems": [
+    "AWS",
+    "MongoDB",
+    "GitHub",
+    "Slack"
+  ],
+  "time_to_full_compromise": 20,
+  "total_tools_infected": 1,
+  "layers": 1,
+  "propagation_speed": 0,
+  "threat_amplification": 1.0,
+  "infection_probability": 0.75,
+  "risk_summary": "Attack spreads at 0 tools/minute with 75.0% infection probability"
+}

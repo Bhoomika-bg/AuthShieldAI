@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alerts - AuthShield AI</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/alerts.css">
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <div id="sidebar-container"></div>
+
+  <!-- Navbar -->
+  <div id="navbar-container"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="page-container alerts-page">
+      <!-- Page Header -->
+      <div class="alerts-header">
+        <h1>Active Alerts</h1>
+        <p class="subtitle">Critical threats requiring immediate attention and containment</p>
+      </div>
+
+      <!-- Alert Summary -->
+      <div class="alert-summary">
+        <div class="summary-card critical">
+          <span class="summary-label">Critical Threats</span>
+          <span class="summary-value" id="critical-count">0</span>
+        </div>
+        <div class="summary-card high">
+          <span class="summary-label">High Priority</span>
+          <span class="summary-value" id="high-count">0</span>
+        </div>
+        <div class="summary-card medium">
+          <span class="summary-label">Medium Priority</span>
+          <span class="summary-value" id="medium-count">0</span>
+        </div>
+      </div>
+
+      <!-- Alerts Grid -->
+      <div class="alerts-container" id="alerts-container">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Threat Detail Modal -->
+  <div id="threat-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modal-title">Threat Details</h2>
+        <button class="close-btn" onclick="document.getElementById('threat-modal').classList.add('hidden')">×</button>
+      </div>
+      <div class="modal-body" id="modal-body">
+        <!-- Populated by JS -->
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" onclick="document.getElementById('threat-modal').classList.add('hidden')">Close</button>
+        <button class="btn btn-danger" id="acknowledge-threat">Acknowledge & Log</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Load Components & Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/alerts.js"></script>
+</body>
+</html>
